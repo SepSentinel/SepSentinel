@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "AD5940BCBZ-RL7") (type "KiCad") (uri "/Users/isaacshen/Downloads/AD5940BCBZ-RL7/AD5940BCBZ-RL7.kicad_sym") (options "") (descr ""))
+	(lib (name "MDBT50Q-1MV2") (type "KiCad") (uri "/Users/isaacshen/Downloads/MDBT50Q-1MV2/MDBT50Q-1MV2.kicad_sym") (options "") (descr ""))
+	(lib (name "MAX30102EFD_T") (type "KiCad") (uri "/Users/isaacshen/Downloads/MAX30102EFD_T/MAX30102EFD_T.kicad_sym") (options "") (descr ""))
+)
