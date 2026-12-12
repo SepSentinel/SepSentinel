@@ -1,0 +1,2611 @@
+{
+ "components": {
+  "C1": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "DVDD_REG_1V8",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C1",
+   "uuid": "0d3412b0-c9af-4a0a-b2e1-c20fea7a2e6b",
+   "value": "0.47uF"
+  },
+  "C10": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "Net-(C10-Pad1)",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "Net-(C10-Pad2)",
+     "type": "passive"
+    }
+   },
+   "ref": "C10",
+   "uuid": "8010b113-7f76-5f38-be49-eded191356d9",
+   "value": "0.1uF"
+  },
+  "C11": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "VBAT_SENSE",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C11",
+   "uuid": "b3d19b65-7447-5773-969a-616fd6a9e43b",
+   "value": "0.1uF"
+  },
+  "C12": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C12",
+   "uuid": "b6ccaef8-c0c5-5c67-bdbe-eebb6d03ffa9",
+   "value": "1uF"
+  },
+  "C13": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+1V8",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C13",
+   "uuid": "5114a05e-3625-5f27-8e23-0e773fc1b4f8",
+   "value": "1uF"
+  },
+  "C14": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+BATT",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C14",
+   "uuid": "0b120f06-0261-5a6f-b19a-03f016ee570c",
+   "value": "1uF"
+  },
+  "C15": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C15",
+   "uuid": "d32b1fd7-b5df-5a80-b447-cf568fbf9b3a",
+   "value": "1uF"
+  },
+  "C16": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+5V",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C16",
+   "uuid": "bf02e71a-0b43-5c16-8e0f-5473f96c0a29",
+   "value": "4.7uF"
+  },
+  "C17": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+BATT",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C17",
+   "uuid": "7153ef66-9bf8-5989-95ef-1f6e826f4856",
+   "value": "4.7uF"
+  },
+  "C18": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C18",
+   "uuid": "bf1d3c95-2129-5115-a475-ca57e4a550ad",
+   "value": "0.1uF"
+  },
+  "C19": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AVDD",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "passive"
+    }
+   },
+   "ref": "C19",
+   "uuid": "9a018a74-05a6-552e-b4b5-f696d5830f1b",
+   "value": "10uF"
+  },
+  "C2": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AVDD_REG",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "passive"
+    }
+   },
+   "ref": "C2",
+   "uuid": "861c7c87-5ab4-44a9-a5c1-264fc86e70ee",
+   "value": "0.47uF"
+  },
+  "C20": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AVDD",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "passive"
+    }
+   },
+   "ref": "C20",
+   "uuid": "d7a93ee4-e5ca-580a-8009-5dddf92fb9c4",
+   "value": "0.1uF"
+  },
+  "C21": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C21",
+   "uuid": "e2310d6c-d4b6-51a5-b7a1-03bed458c1c7",
+   "value": "0.1uF"
+  },
+  "C22": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C22",
+   "uuid": "ef0c749d-fb73-5785-9cc2-885e307f1ecc",
+   "value": "0.1uF"
+  },
+  "C23": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C23",
+   "uuid": "7d39cd8b-8c0e-545f-8991-9dab3f033f93",
+   "value": "4.7uF"
+  },
+  "C24": {
+   "dnp": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "XTALI",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C24",
+   "uuid": "ed4f5140-9dec-5e89-83f4-776916708b81",
+   "value": "12pF"
+  },
+  "C25": {
+   "dnp": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "XTALO",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C25",
+   "uuid": "5047d44d-df5a-5407-beb8-6480b7893a2e",
+   "value": "12pF"
+  },
+  "C26": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AVDD",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "passive"
+    }
+   },
+   "ref": "C26",
+   "uuid": "db914e62-0700-5b8c-b499-42912f0fc2de",
+   "value": "0.1uF"
+  },
+  "C27": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "VBIAS0",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "passive"
+    }
+   },
+   "ref": "C27",
+   "uuid": "873611cc-e8d8-5581-a49c-1357c7889057",
+   "value": "0.1uF"
+  },
+  "C28": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "VZERO0",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "passive"
+    }
+   },
+   "ref": "C28",
+   "uuid": "e23dbc46-73d7-5d3a-a82c-bcb4a4114337",
+   "value": "0.1uF"
+  },
+  "C29": {
+   "dnp": true,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AVDD",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "passive"
+    }
+   },
+   "ref": "C29",
+   "uuid": "338355b2-bce6-54a1-9d22-96878e80e28f",
+   "value": "0.1uF"
+  },
+  "C3": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "VREF_1V82",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "passive"
+    }
+   },
+   "ref": "C3",
+   "uuid": "c90a6eff-25d3-4d36-82b4-1d901fe9d18c",
+   "value": "4.7uF"
+  },
+  "C30": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "LPF0",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "passive"
+    }
+   },
+   "ref": "C30",
+   "uuid": "71eabd0c-4e41-5c50-be52-6871411ee3b6",
+   "value": "1uF"
+  },
+  "C31": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+5V",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C31",
+   "uuid": "8919370c-e69f-5fed-bb88-91796a54aab0",
+   "value": "4.7uF"
+  },
+  "C4": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "VREF_2V5",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "passive"
+    }
+   },
+   "ref": "C4",
+   "uuid": "c298edb2-939c-4168-bddc-8fab4d1786a2",
+   "value": "0.47uF"
+  },
+  "C5": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "VBIAS_CAP",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "passive"
+    }
+   },
+   "ref": "C5",
+   "uuid": "fbb8bf11-9c93-424e-a3f7-82e84df9f050",
+   "value": "0.47uF"
+  },
+  "C6": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C6",
+   "uuid": "263677ad-ee86-425b-a536-88a1f57f3586",
+   "value": "0.1uF"
+  },
+  "C7": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "passive"
+    }
+   },
+   "ref": "C7",
+   "uuid": "fc8a60f1-5b45-4406-ac4d-ea604f8cb75d",
+   "value": "10uF"
+  },
+  "C8": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "passive"
+    }
+   },
+   "ref": "C8",
+   "uuid": "b303d3e0-0516-4582-b30b-1f0aac9ac51a",
+   "value": "0.1uF"
+  },
+  "C9": {
+   "dnp": false,
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "lib_id": "Device:C_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+1V8",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "C9",
+   "uuid": "d8369a30-8cf3-4172-a770-911d97cf59be",
+   "value": "0.1uF"
+  },
+  "D1": {
+   "dnp": false,
+   "footprint": "LED_SMD:LED_0603_1608Metric",
+   "lib_id": "Device:LED",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "K",
+     "nc_flag": false,
+     "net": "Net-(D1-Pad1)",
+     "type": "passive"
+    },
+    "2": {
+     "name": "A",
+     "nc_flag": false,
+     "net": "Net-(D1-Pad2)",
+     "type": "passive"
+    }
+   },
+   "ref": "D1",
+   "uuid": "3ba432cf-8bee-5d11-a75d-51d843305601",
+   "value": "GREEN"
+  },
+  "F1": {
+   "dnp": false,
+   "footprint": "Fuse:Fuse_1206_3216Metric",
+   "lib_id": "Device:Polyfuse",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "VBUS",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+5V",
+     "type": "passive"
+    }
+   },
+   "ref": "F1",
+   "uuid": "3d3de9a1-4abe-5bb2-93e1-af49bfddf5bd",
+   "value": "500mA PTC"
+  },
+  "FB1": {
+   "dnp": false,
+   "footprint": "Inductor_SMD:L_0603_1608Metric",
+   "lib_id": "Device:FerriteBead_Small",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AVDD",
+     "type": "passive"
+    }
+   },
+   "ref": "FB1",
+   "uuid": "cebe2956-c32e-564c-b110-9e130161c586",
+   "value": "120R@100MHz"
+  },
+  "J2": {
+   "dnp": false,
+   "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+   "lib_id": "Connector_Generic:Conn_01x06",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "Pin_1",
+     "nc_flag": false,
+     "net": "WE_LAC",
+     "type": "passive"
+    },
+    "2": {
+     "name": "Pin_2",
+     "nc_flag": false,
+     "net": "WE_IL6",
+     "type": "passive"
+    },
+    "3": {
+     "name": "Pin_3",
+     "nc_flag": false,
+     "net": "WE_PH",
+     "type": "passive"
+    },
+    "4": {
+     "name": "Pin_4",
+     "nc_flag": false,
+     "net": "RE",
+     "type": "passive"
+    },
+    "5": {
+     "name": "Pin_5",
+     "nc_flag": false,
+     "net": "CE",
+     "type": "passive"
+    },
+    "6": {
+     "name": "Pin_6",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "passive"
+    }
+   },
+   "ref": "J2",
+   "uuid": "02c517a1-9e50-4f87-be49-f735c81f6f27",
+   "value": "Conn_01x06"
+  },
+  "J3": {
+   "dnp": false,
+   "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+   "lib_id": "Connector_Generic:Conn_01x02",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "Pin_1",
+     "nc_flag": false,
+     "net": "+BATT",
+     "type": "passive"
+    },
+    "2": {
+     "name": "Pin_2",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "J3",
+   "uuid": "9dfa621d-d6d9-4ecf-9c25-2a6b2210d448",
+   "value": "Conn_01x02"
+  },
+  "J4": {
+   "dnp": false,
+   "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+   "lib_id": "Connector_Generic:Conn_01x04",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "Pin_1",
+     "nc_flag": false,
+     "net": "Net-(J4-Pad1)",
+     "type": "passive"
+    },
+    "2": {
+     "name": "Pin_2",
+     "nc_flag": false,
+     "net": "Net-(J4-Pad2)",
+     "type": "passive"
+    },
+    "3": {
+     "name": "Pin_3",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "passive"
+    },
+    "4": {
+     "name": "Pin_4",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "J4",
+   "uuid": "5ab4ac89-01d8-4551-988d-f1aa9434edf9",
+   "value": "Conn_01x04"
+  },
+  "J5": {
+   "dnp": false,
+   "footprint": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+   "lib_id": "Connector:USB_C_Receptacle_USB2.0_16P",
+   "on_board": true,
+   "pins": {
+    "A1": {
+     "name": "GND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    },
+    "A12": {
+     "name": "GND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    },
+    "A4": {
+     "name": "VBUS",
+     "nc_flag": false,
+     "net": "VBUS",
+     "type": "passive"
+    },
+    "A5": {
+     "name": "CC1",
+     "nc_flag": false,
+     "net": "Net-(J5-PadA5)",
+     "type": "bidirectional"
+    },
+    "A6": {
+     "name": "D+",
+     "nc_flag": false,
+     "net": "USB_DP",
+     "type": "bidirectional"
+    },
+    "A7": {
+     "name": "D-",
+     "nc_flag": false,
+     "net": "USB_DM",
+     "type": "bidirectional"
+    },
+    "A8": {
+     "name": "SBU1",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "A9": {
+     "name": "VBUS",
+     "nc_flag": false,
+     "net": "VBUS",
+     "type": "passive"
+    },
+    "B1": {
+     "name": "GND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    },
+    "B12": {
+     "name": "GND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    },
+    "B4": {
+     "name": "VBUS",
+     "nc_flag": false,
+     "net": "VBUS",
+     "type": "passive"
+    },
+    "B5": {
+     "name": "CC2",
+     "nc_flag": false,
+     "net": "Net-(J5-PadB5)",
+     "type": "bidirectional"
+    },
+    "B6": {
+     "name": "D+",
+     "nc_flag": false,
+     "net": "USB_DP",
+     "type": "bidirectional"
+    },
+    "B7": {
+     "name": "D-",
+     "nc_flag": false,
+     "net": "USB_DM",
+     "type": "bidirectional"
+    },
+    "B8": {
+     "name": "SBU2",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "B9": {
+     "name": "VBUS",
+     "nc_flag": false,
+     "net": "VBUS",
+     "type": "passive"
+    },
+    "SH": {
+     "name": "SHIELD",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "J5",
+   "uuid": "269efafb-e516-4330-ba8f-e51b4c733f39",
+   "value": "USB_C_Receptacle_USB2.0_16P"
+  },
+  "JP1": {
+   "dnp": false,
+   "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+   "lib_id": "Connector_Generic:Conn_01x03",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "Pin_1",
+     "nc_flag": false,
+     "net": "CE",
+     "type": "passive"
+    },
+    "2": {
+     "name": "Pin_2",
+     "nc_flag": false,
+     "net": "RE",
+     "type": "passive"
+    },
+    "3": {
+     "name": "Pin_3",
+     "nc_flag": true,
+     "net": null,
+     "type": "passive"
+    }
+   },
+   "ref": "JP1",
+   "uuid": "3a2bb1f7-1b9d-58c3-8e44-5f8fa8aea424",
+   "value": "RE-CE shunt"
+  },
+  "R10": {
+   "dnp": false,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AFE_RESET",
+     "type": "passive"
+    }
+   },
+   "ref": "R10",
+   "uuid": "4e962146-1a97-5b1c-be84-a901c4eebc1b",
+   "value": "10k"
+  },
+  "R11": {
+   "dnp": false,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "WE_PH",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "Net-(R11-Pad2)",
+     "type": "passive"
+    }
+   },
+   "ref": "R11",
+   "uuid": "0a175986-1f3f-506d-a7fd-d2132a9f77b9",
+   "value": "1k"
+  },
+  "R12": {
+   "dnp": false,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+BATT",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "VBAT_SENSE",
+     "type": "passive"
+    }
+   },
+   "ref": "R12",
+   "uuid": "8825f437-8bee-581a-aae5-288c3e9b8522",
+   "value": "1M"
+  },
+  "R13": {
+   "dnp": false,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "VBAT_SENSE",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "R13",
+   "uuid": "e8fae0e7-3680-5437-93a7-8c80cc692678",
+   "value": "1M"
+  },
+  "R14": {
+   "dnp": false,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "OPTICAL_INT",
+     "type": "passive"
+    }
+   },
+   "ref": "R14",
+   "uuid": "540b0a9f-9889-554d-b08a-cd8977034045",
+   "value": "4.7k"
+  },
+  "R15": {
+   "dnp": false,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+5V",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "Net-(D1-Pad2)",
+     "type": "passive"
+    }
+   },
+   "ref": "R15",
+   "uuid": "55776f10-93bc-52ae-bde8-56589cc0af24",
+   "value": "1k"
+  },
+  "R16": {
+   "dnp": false,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "Net-(D1-Pad1)",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "CHG_STAT",
+     "type": "passive"
+    }
+   },
+   "ref": "R16",
+   "uuid": "06e099b0-48bf-5314-b5de-48452cabfc42",
+   "value": "100k"
+  },
+  "R17": {
+   "dnp": false,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "CHG_STAT",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "R17",
+   "uuid": "8d2fc01d-2f74-5926-a952-8f213a36a5a5",
+   "value": "150k"
+  },
+  "R18": {
+   "dnp": false,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "R18",
+   "uuid": "643f279e-372f-5542-aad6-309339e47c04",
+   "value": "0R"
+  },
+  "R19": {
+   "dnp": false,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "Net-(R11-Pad2)",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AIN0",
+     "type": "passive"
+    }
+   },
+   "ref": "R19",
+   "uuid": "04ab4285-b9e0-5245-bdb9-7e9f58631f34",
+   "value": "0R"
+  },
+  "R3": {
+   "dnp": false,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "Net-(R3-Pad1)",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "R3",
+   "uuid": "b52af189-d15d-412e-b2f5-ab326789bf82",
+   "value": "10k"
+  },
+  "R4": {
+   "dnp": false,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "I2C_SCL",
+     "type": "passive"
+    }
+   },
+   "ref": "R4",
+   "uuid": "4501f1d2-f6b2-4dc0-81fa-5484d57fb740",
+   "value": "4.7k"
+  },
+  "R5": {
+   "dnp": false,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "I2C_SDA",
+     "type": "passive"
+    }
+   },
+   "ref": "R5",
+   "uuid": "0f59a055-56ed-4832-aa6c-2c78c5e83e38",
+   "value": "4.7k"
+  },
+  "R6": {
+   "dnp": false,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "Net-(J5-PadA5)",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "R6",
+   "uuid": "8475efe8-cc15-496b-b880-b0e0dcc4aa03",
+   "value": "5.1k"
+  },
+  "R7": {
+   "dnp": false,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "Net-(J5-PadB5)",
+     "type": "passive"
+    }
+   },
+   "ref": "R7",
+   "uuid": "0f83e812-4299-424b-ba69-bba5abaf99b3",
+   "value": "5.1k"
+  },
+  "R8": {
+   "dnp": false,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "Net-(R8-Pad1)",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "Net-(R8-Pad2)",
+     "type": "passive"
+    }
+   },
+   "ref": "R8",
+   "uuid": "1303d095-28f7-5a9d-866a-b640e2832eee",
+   "value": "10k 0.1%"
+  },
+  "R9": {
+   "dnp": true,
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "lib_id": "Device:R",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "Net-(C10-Pad1)",
+     "type": "passive"
+    },
+    "2": {
+     "name": "",
+     "nc_flag": false,
+     "net": "Net-(C10-Pad2)",
+     "type": "passive"
+    }
+   },
+   "ref": "R9",
+   "uuid": "bc877487-212a-5eb7-9810-e323d1bcbe9a",
+   "value": "1M"
+  },
+  "TP1": {
+   "dnp": false,
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "lib_id": "Connector:TestPoint",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "1",
+     "nc_flag": false,
+     "net": "WE_LAC",
+     "type": "passive"
+    }
+   },
+   "ref": "TP1",
+   "uuid": "d6ea30db-c67e-5b61-b170-049b903c73f1",
+   "value": "SE0"
+  },
+  "TP2": {
+   "dnp": false,
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "lib_id": "Connector:TestPoint",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "1",
+     "nc_flag": false,
+     "net": "WE_IL6",
+     "type": "passive"
+    }
+   },
+   "ref": "TP2",
+   "uuid": "a8faa4e0-f53e-587f-8806-4ff41cc5fcec",
+   "value": "DE0"
+  },
+  "TP3": {
+   "dnp": false,
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "lib_id": "Connector:TestPoint",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "1",
+     "nc_flag": false,
+     "net": "RE",
+     "type": "passive"
+    }
+   },
+   "ref": "TP3",
+   "uuid": "421bdebb-8087-56e7-982a-6e2d7b6c0dd0",
+   "value": "RE0"
+  },
+  "TP4": {
+   "dnp": false,
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "lib_id": "Connector:TestPoint",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "1",
+     "nc_flag": false,
+     "net": "CE",
+     "type": "passive"
+    }
+   },
+   "ref": "TP4",
+   "uuid": "fe5e48f0-2f45-5880-9e5f-2a118cf6f6aa",
+   "value": "CE0"
+  },
+  "TP5": {
+   "dnp": false,
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "lib_id": "Connector:TestPoint",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "1",
+     "nc_flag": false,
+     "net": "AIN0",
+     "type": "passive"
+    }
+   },
+   "ref": "TP5",
+   "uuid": "1410147b-6a06-568a-9a8e-ee55a7f294f5",
+   "value": "AIN0"
+  },
+  "TP6": {
+   "dnp": false,
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "lib_id": "Connector:TestPoint",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "1",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "passive"
+    }
+   },
+   "ref": "TP6",
+   "uuid": "b3dd81e0-7480-5eeb-9b12-8f27e08f5c13",
+   "value": "AGND"
+  },
+  "TP7": {
+   "dnp": false,
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "lib_id": "Connector:TestPoint",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "1",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "passive"
+    }
+   },
+   "ref": "TP7",
+   "uuid": "99b52a51-ee51-5ec7-8712-02884f63ebb6",
+   "value": "+3V3"
+  },
+  "TP8": {
+   "dnp": false,
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "lib_id": "Connector:TestPoint",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "1",
+     "nc_flag": false,
+     "net": "VBIAS0",
+     "type": "passive"
+    }
+   },
+   "ref": "TP8",
+   "uuid": "e26666c5-16a8-5e1b-a829-8302e41a46f2",
+   "value": "VBIAS0"
+  },
+  "TP9": {
+   "dnp": false,
+   "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+   "lib_id": "Connector:TestPoint",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "1",
+     "nc_flag": false,
+     "net": "VZERO0",
+     "type": "passive"
+    }
+   },
+   "ref": "TP9",
+   "uuid": "726033b3-ba0a-58fc-a948-01e4be002fb3",
+   "value": "VZERO0"
+  },
+  "U1": {
+   "dnp": false,
+   "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+   "lib_id": "Regulator_Linear:AP2112K-3.3",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "VIN",
+     "nc_flag": false,
+     "net": "+BATT",
+     "type": "power_in"
+    },
+    "2": {
+     "name": "GND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "power_in"
+    },
+    "3": {
+     "name": "EN",
+     "nc_flag": false,
+     "net": "+BATT",
+     "type": "input"
+    },
+    "4": {
+     "name": "NC",
+     "nc_flag": false,
+     "net": null,
+     "type": "no_connect"
+    },
+    "5": {
+     "name": "VOUT",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "power_out"
+    }
+   },
+   "ref": "U1",
+   "uuid": "4842738d-2aaf-4890-a1a7-effda68f1bb4",
+   "value": "AP2112K-3.3"
+  },
+  "U2": {
+   "dnp": false,
+   "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+   "lib_id": "Battery_Management:MCP73831-2-OT",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "STAT",
+     "nc_flag": false,
+     "net": "Net-(D1-Pad1)",
+     "type": "tri_state"
+    },
+    "2": {
+     "name": "V_{SS}",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "power_in"
+    },
+    "3": {
+     "name": "V_{BAT}",
+     "nc_flag": false,
+     "net": "+BATT",
+     "type": "power_out"
+    },
+    "4": {
+     "name": "V_{DD}",
+     "nc_flag": false,
+     "net": "+5V",
+     "type": "power_in"
+    },
+    "5": {
+     "name": "PROG",
+     "nc_flag": false,
+     "net": "Net-(R3-Pad1)",
+     "type": "input"
+    }
+   },
+   "ref": "U2",
+   "uuid": "38821926-f9c7-492b-9419-fc1954ec6da9",
+   "value": "MCP73831-2-OT"
+  },
+  "U3": {
+   "dnp": false,
+   "footprint": "AD5941:QFN50P700X700X80-49N",
+   "lib_id": "AD5941BCPZ-RL7:AD5941BCPZ-RL7",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "RC0_2",
+     "nc_flag": true,
+     "net": null,
+     "type": "passive"
+    },
+    "10": {
+     "name": "DNC",
+     "nc_flag": false,
+     "net": null,
+     "type": "no_connect"
+    },
+    "11": {
+     "name": "XTALI",
+     "nc_flag": false,
+     "net": "XTALI",
+     "type": "input"
+    },
+    "12": {
+     "name": "XTALO",
+     "nc_flag": false,
+     "net": "XTALO",
+     "type": "output"
+    },
+    "13": {
+     "name": "DGND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "power_in"
+    },
+    "14": {
+     "name": "DVDD_REG_1V8",
+     "nc_flag": false,
+     "net": "DVDD_REG_1V8",
+     "type": "passive"
+    },
+    "15": {
+     "name": "~{CS}",
+     "nc_flag": false,
+     "net": "ECHEM_CS",
+     "type": "bidirectional"
+    },
+    "16": {
+     "name": "SCLK",
+     "nc_flag": false,
+     "net": "SPI_SCK",
+     "type": "input"
+    },
+    "17": {
+     "name": "MOSI",
+     "nc_flag": false,
+     "net": "SPI_MOSI",
+     "type": "input"
+    },
+    "18": {
+     "name": "MISO",
+     "nc_flag": false,
+     "net": "SPI_MISO",
+     "type": "output"
+    },
+    "19": {
+     "name": "GPIO0",
+     "nc_flag": false,
+     "net": "ECHEM_INT",
+     "type": "bidirectional"
+    },
+    "2": {
+     "name": "RC0_1",
+     "nc_flag": false,
+     "net": "Net-(C10-Pad2)",
+     "type": "passive"
+    },
+    "20": {
+     "name": "GPIO1",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "21": {
+     "name": "GPIO2",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "22": {
+     "name": "~{RESET}",
+     "nc_flag": false,
+     "net": "AFE_RESET",
+     "type": "input"
+    },
+    "23": {
+     "name": "DGND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "power_in"
+    },
+    "24": {
+     "name": "DNC",
+     "nc_flag": false,
+     "net": null,
+     "type": "no_connect"
+    },
+    "25": {
+     "name": "DGND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "power_in"
+    },
+    "26": {
+     "name": "IOVDD",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "power_in"
+    },
+    "27": {
+     "name": "AFE3",
+     "nc_flag": true,
+     "net": null,
+     "type": "passive"
+    },
+    "28": {
+     "name": "AFE4",
+     "nc_flag": true,
+     "net": null,
+     "type": "passive"
+    },
+    "29": {
+     "name": "AGND",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "power_in"
+    },
+    "3": {
+     "name": "RC0_0",
+     "nc_flag": false,
+     "net": "Net-(C10-Pad1)",
+     "type": "passive"
+    },
+    "30": {
+     "name": "AVDD",
+     "nc_flag": false,
+     "net": "AVDD",
+     "type": "power_in"
+    },
+    "31": {
+     "name": "VBIAS_CAP",
+     "nc_flag": false,
+     "net": "VBIAS_CAP",
+     "type": "passive"
+    },
+    "32": {
+     "name": "RCAL0",
+     "nc_flag": false,
+     "net": "Net-(R8-Pad1)",
+     "type": "passive"
+    },
+    "33": {
+     "name": "RCAL1",
+     "nc_flag": false,
+     "net": "Net-(R8-Pad2)",
+     "type": "passive"
+    },
+    "34": {
+     "name": "AFE1",
+     "nc_flag": true,
+     "net": null,
+     "type": "passive"
+    },
+    "35": {
+     "name": "AFE2",
+     "nc_flag": true,
+     "net": null,
+     "type": "passive"
+    },
+    "36": {
+     "name": "AIN3/BUF_VREF1V8",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "37": {
+     "name": "AIN2",
+     "nc_flag": true,
+     "net": null,
+     "type": "input"
+    },
+    "38": {
+     "name": "AIN1",
+     "nc_flag": true,
+     "net": null,
+     "type": "input"
+    },
+    "39": {
+     "name": "AIN0",
+     "nc_flag": false,
+     "net": "AIN0",
+     "type": "input"
+    },
+    "4": {
+     "name": "VREF_2V5",
+     "nc_flag": false,
+     "net": "VREF_2V5",
+     "type": "passive"
+    },
+    "40": {
+     "name": "AIN4/LPF0",
+     "nc_flag": false,
+     "net": "LPF0",
+     "type": "input"
+    },
+    "41": {
+     "name": "AVDD",
+     "nc_flag": false,
+     "net": "AVDD",
+     "type": "power_in"
+    },
+    "42": {
+     "name": "AGND",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "power_in"
+    },
+    "43": {
+     "name": "VREF_1V8",
+     "nc_flag": false,
+     "net": "VREF_1V82",
+     "type": "passive"
+    },
+    "44": {
+     "name": "AGND_REF",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "power_in"
+    },
+    "45": {
+     "name": "SE0",
+     "nc_flag": false,
+     "net": "WE_LAC",
+     "type": "input"
+    },
+    "46": {
+     "name": "DE0",
+     "nc_flag": false,
+     "net": "WE_IL6",
+     "type": "input"
+    },
+    "47": {
+     "name": "CE0",
+     "nc_flag": false,
+     "net": "CE",
+     "type": "input"
+    },
+    "48": {
+     "name": "RE0",
+     "nc_flag": false,
+     "net": "RE",
+     "type": "input"
+    },
+    "49": {
+     "name": "EXP",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "power_in"
+    },
+    "5": {
+     "name": "AVDD_REG",
+     "nc_flag": false,
+     "net": "AVDD_REG",
+     "type": "power_in"
+    },
+    "6": {
+     "name": "DVDD",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "power_in"
+    },
+    "7": {
+     "name": "DNC",
+     "nc_flag": false,
+     "net": null,
+     "type": "no_connect"
+    },
+    "8": {
+     "name": "VBIAS0",
+     "nc_flag": false,
+     "net": "VBIAS0",
+     "type": "output"
+    },
+    "9": {
+     "name": "VZERO0",
+     "nc_flag": false,
+     "net": "VZERO0",
+     "type": "output"
+    }
+   },
+   "ref": "U3",
+   "uuid": "23d1b8d0-0b2e-4c58-a7f4-8627492deb62",
+   "value": "AD5941BCPZ-RL7"
+  },
+  "U4": {
+   "dnp": false,
+   "footprint": "MDBT50Q-1MV2:XCVR_MDBT50Q-1MV2",
+   "lib_id": "MDBT50Q-1MV2:MDBT50Q-1MV2",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "GND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "power_in"
+    },
+    "10": {
+     "name": "P0.29/AIN5",
+     "nc_flag": false,
+     "net": "VBAT_SENSE",
+     "type": "bidirectional"
+    },
+    "11": {
+     "name": "P0.02/AIN0",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "12": {
+     "name": "P0.31/AIN7",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "13": {
+     "name": "P0.28/AIN4",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "14": {
+     "name": "P0.30/AIN6",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "15": {
+     "name": "GND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "power_in"
+    },
+    "16": {
+     "name": "P0.27",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "17": {
+     "name": "P0.00/XL1",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "18": {
+     "name": "P0.01/XL2",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "19": {
+     "name": "P0.26",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "2": {
+     "name": "GND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "power_in"
+    },
+    "20": {
+     "name": "P0.04/AIN2",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "21": {
+     "name": "P0.05/AIN3",
+     "nc_flag": false,
+     "net": "AFE_RESET",
+     "type": "bidirectional"
+    },
+    "22": {
+     "name": "P0.06",
+     "nc_flag": false,
+     "net": "CHG_STAT",
+     "type": "bidirectional"
+    },
+    "23": {
+     "name": "P0.07/TRACECLK",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "24": {
+     "name": "P0.08",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "25": {
+     "name": "P1.08",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "26": {
+     "name": "P1.09/TRACEDATA3",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "27": {
+     "name": "P0.11/TRACEDATA2",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "28": {
+     "name": "VDD",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "power_in"
+    },
+    "29": {
+     "name": "P0.12/TRACEDATA1",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "3": {
+     "name": "P1.10",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "30": {
+     "name": "VDDH",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "power_in"
+    },
+    "31": {
+     "name": "DCCH",
+     "nc_flag": true,
+     "net": null,
+     "type": "power_in"
+    },
+    "32": {
+     "name": "VBUS",
+     "nc_flag": false,
+     "net": "+5V",
+     "type": "power_in"
+    },
+    "33": {
+     "name": "GND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "power_in"
+    },
+    "34": {
+     "name": "D-",
+     "nc_flag": false,
+     "net": "USB_DM",
+     "type": "bidirectional"
+    },
+    "35": {
+     "name": "D+",
+     "nc_flag": false,
+     "net": "USB_DP",
+     "type": "bidirectional"
+    },
+    "36": {
+     "name": "P0.14",
+     "nc_flag": false,
+     "net": "SPI_SCK",
+     "type": "bidirectional"
+    },
+    "37": {
+     "name": "P0.13",
+     "nc_flag": false,
+     "net": "ECHEM_CS",
+     "type": "bidirectional"
+    },
+    "38": {
+     "name": "P0.16",
+     "nc_flag": false,
+     "net": "SPI_MISO",
+     "type": "bidirectional"
+    },
+    "39": {
+     "name": "P0.15",
+     "nc_flag": false,
+     "net": "SPI_MOSI",
+     "type": "bidirectional"
+    },
+    "4": {
+     "name": "P1.11",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "40": {
+     "name": "P0.18/~{RESET}",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "41": {
+     "name": "P0.17",
+     "nc_flag": false,
+     "net": "ECHEM_INT",
+     "type": "bidirectional"
+    },
+    "42": {
+     "name": "P0.19",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "43": {
+     "name": "P0.21",
+     "nc_flag": false,
+     "net": "I2C_SCL",
+     "type": "bidirectional"
+    },
+    "44": {
+     "name": "P0.20",
+     "nc_flag": false,
+     "net": "OPTICAL_INT",
+     "type": "bidirectional"
+    },
+    "45": {
+     "name": "P0.23",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "46": {
+     "name": "P0.22",
+     "nc_flag": false,
+     "net": "I2C_SDA",
+     "type": "bidirectional"
+    },
+    "47": {
+     "name": "P1.00/TRACEDATA0",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "48": {
+     "name": "P0.24",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "49": {
+     "name": "P0.25",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "5": {
+     "name": "P1.12",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "50": {
+     "name": "P1.02",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "51": {
+     "name": "SWDIO",
+     "nc_flag": false,
+     "net": "Net-(J4-Pad2)",
+     "type": "bidirectional"
+    },
+    "52": {
+     "name": "P0.09/NFC1",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "53": {
+     "name": "SWDCLK",
+     "nc_flag": false,
+     "net": "Net-(J4-Pad1)",
+     "type": "input"
+    },
+    "54": {
+     "name": "P0.10/NFC2",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "55": {
+     "name": "GND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "power_in"
+    },
+    "56": {
+     "name": "P1.04",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "57": {
+     "name": "P1.06",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "58": {
+     "name": "P1.07",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "59": {
+     "name": "P1.05",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "6": {
+     "name": "P1.13",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "60": {
+     "name": "P1.03",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "61": {
+     "name": "P1.01",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "7": {
+     "name": "P1.14",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "8": {
+     "name": "P1.15",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    },
+    "9": {
+     "name": "P0.03/AIN1",
+     "nc_flag": true,
+     "net": null,
+     "type": "bidirectional"
+    }
+   },
+   "ref": "U4",
+   "uuid": "ef2395e9-8637-4e0c-9a78-dd42b810b6c8",
+   "value": "MDBT50Q-1MV2"
+  },
+  "U5": {
+   "dnp": false,
+   "footprint": "MAX30102EFD_T:XDCR_MAX30101EFD_",
+   "lib_id": "MAX30102EFD_T:MAX30102EFD_T",
+   "on_board": true,
+   "pins": {
+    "10": {
+     "name": "VLED+",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "power_in"
+    },
+    "11": {
+     "name": "VDD",
+     "nc_flag": false,
+     "net": "+1V8",
+     "type": "power_in"
+    },
+    "12": {
+     "name": "GND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "power_in"
+    },
+    "13": {
+     "name": "~{INT}",
+     "nc_flag": false,
+     "net": "OPTICAL_INT",
+     "type": "input"
+    },
+    "2": {
+     "name": "SCL",
+     "nc_flag": false,
+     "net": "I2C_SCL",
+     "type": "input"
+    },
+    "3": {
+     "name": "SDA",
+     "nc_flag": false,
+     "net": "I2C_SDA",
+     "type": "bidirectional"
+    },
+    "4": {
+     "name": "PGND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "power_in"
+    },
+    "9": {
+     "name": "VLED+",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "power_in"
+    }
+   },
+   "ref": "U5",
+   "uuid": "5b142448-7793-456f-b77f-ad351016ed0d",
+   "value": "MAX30102EFD_T"
+  },
+  "U6": {
+   "dnp": false,
+   "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+   "lib_id": "Regulator_Linear:AP2112K-1.8",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "VIN",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "power_in"
+    },
+    "2": {
+     "name": "GND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "power_in"
+    },
+    "3": {
+     "name": "EN",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "input"
+    },
+    "4": {
+     "name": "NC",
+     "nc_flag": false,
+     "net": null,
+     "type": "no_connect"
+    },
+    "5": {
+     "name": "VOUT",
+     "nc_flag": false,
+     "net": "+1V8",
+     "type": "power_out"
+    }
+   },
+   "ref": "U6",
+   "uuid": "75e56734-35c6-5cf2-b405-e4764f5a0a2b",
+   "value": "AP2112K-1.8"
+  },
+  "U7": {
+   "dnp": false,
+   "footprint": "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm",
+   "lib_id": "Sensor_Temperature:TMP117xxDRV",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "SCL",
+     "nc_flag": false,
+     "net": "I2C_SCL",
+     "type": "input"
+    },
+    "2": {
+     "name": "GND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "power_in"
+    },
+    "3": {
+     "name": "ALERT",
+     "nc_flag": true,
+     "net": null,
+     "type": "open_collector"
+    },
+    "4": {
+     "name": "ADD0",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "input"
+    },
+    "5": {
+     "name": "V+",
+     "nc_flag": false,
+     "net": "+3V3",
+     "type": "power_in"
+    },
+    "6": {
+     "name": "SDA",
+     "nc_flag": false,
+     "net": "I2C_SDA",
+     "type": "bidirectional"
+    }
+   },
+   "ref": "U7",
+   "uuid": "9829f3ee-3ba1-477a-9b5b-41feb705984a",
+   "value": "TMP117xxDRV"
+  },
+  "U8": {
+   "dnp": false,
+   "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+   "lib_id": "Power_Protection:USBLC6-2SC6",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "I/O1",
+     "nc_flag": false,
+     "net": "USB_DM",
+     "type": "passive"
+    },
+    "2": {
+     "name": "GND",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    },
+    "3": {
+     "name": "I/O2",
+     "nc_flag": false,
+     "net": "USB_DP",
+     "type": "passive"
+    },
+    "4": {
+     "name": "I/O2",
+     "nc_flag": false,
+     "net": "USB_DP",
+     "type": "passive"
+    },
+    "5": {
+     "name": "VBUS",
+     "nc_flag": false,
+     "net": "VBUS",
+     "type": "passive"
+    },
+    "6": {
+     "name": "I/O1",
+     "nc_flag": false,
+     "net": "USB_DM",
+     "type": "passive"
+    }
+   },
+   "ref": "U8",
+   "uuid": "20063f4f-6c91-5af5-b387-30af45082ea3",
+   "value": "USBLC6-2SC6"
+  },
+  "U9": {
+   "dnp": true,
+   "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+   "lib_id": "Amplifier_Operational:MCP6001-OT",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "",
+     "nc_flag": false,
+     "net": "AIN0",
+     "type": "output"
+    },
+    "2": {
+     "name": "V-",
+     "nc_flag": false,
+     "net": "AGND",
+     "type": "power_in"
+    },
+    "3": {
+     "name": "+",
+     "nc_flag": false,
+     "net": "Net-(R11-Pad2)",
+     "type": "input"
+    },
+    "4": {
+     "name": "-",
+     "nc_flag": false,
+     "net": "AIN0",
+     "type": "input"
+    },
+    "5": {
+     "name": "V+",
+     "nc_flag": false,
+     "net": "AVDD",
+     "type": "power_in"
+    }
+   },
+   "ref": "U9",
+   "uuid": "89665498-2838-5df3-8cf8-e8ab73d17f60",
+   "value": "MCP6001"
+  },
+  "Y1": {
+   "dnp": true,
+   "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+   "lib_id": "Device:Crystal_GND24",
+   "on_board": true,
+   "pins": {
+    "1": {
+     "name": "1",
+     "nc_flag": false,
+     "net": "XTALI",
+     "type": "passive"
+    },
+    "2": {
+     "name": "G",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    },
+    "3": {
+     "name": "3",
+     "nc_flag": false,
+     "net": "XTALO",
+     "type": "passive"
+    },
+    "4": {
+     "name": "G",
+     "nc_flag": false,
+     "net": "GND",
+     "type": "passive"
+    }
+   },
+   "ref": "Y1",
+   "uuid": "92741b6e-2aa9-5437-98da-8e043bc1fea3",
+   "value": "16MHz"
+  }
+ }
+}
